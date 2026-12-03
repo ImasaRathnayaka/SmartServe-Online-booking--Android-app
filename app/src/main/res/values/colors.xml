@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="ss_color_login">#5B21B6</color>
+    <color name="ss_color_home">#1D4ED8</color>
+    <color name="ss_color_booking">#047857</color>
+    <color name="ss_color_history">#B45309</color>
+
+
+    <color name="ss_primary">#1D4ED8</color>
+    <color name="ss_primary_dark">#1E3A8A</color>
+    <color name="ss_secondary">#047857</color>
+    <color name="ss_login_accent">#5B21B6</color>
+    <color name="ss_booking_accent">#047857</color>
+
+
+    <color name="ss_bg">#F8FAFC</color>
+    <color name="ss_surface">#FFFFFF</color>
+    <color name="ss_text_primary">#0F172A</color>
+    <color name="ss_text_secondary">#475569</color>
+    <color name="ss_border">#CBD5E1</color>
+    <color name="ss_white">#FFFFFF</color>
+
+
+    <color name="ss_gov_bg">#DBEAFE</color>
+    <color name="ss_gov_text">#1E40AF</color>
+    <color name="ss_priv_bg">#D1FAE5</color>
+    <color name="ss_priv_text">#065F46</color>
+
+
+    <color name="ss_danger">#B91C1C</color>
+
+    <color name="ss_teal_header">#0F4C5C</color>
+    <color name="ss_teal_soft">#E6F0F2</color>
+    <color name="ss_orange_cta">#E05A2B</color>
+</resources>

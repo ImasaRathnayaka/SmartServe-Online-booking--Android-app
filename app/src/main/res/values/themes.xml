@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SmartServe" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ss_primary</item>
+        <item name="colorPrimaryDark">@color/ss_primary_dark</item>
+        <item name="colorSecondary">@color/ss_secondary</item>
+        <item name="android:windowBackground">@color/ss_bg</item>
+        <item name="android:statusBarColor">@color/ss_primary_dark</item>
+    </style>
+    <style name="TimeSlotPill">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ss_text_primary</item>
+        <item name="android:background">@drawable/bg_slot_unselected</item>
+    </style>
+
+    <style name="Theme.SmartServe" parent="Base.Theme.SmartServe" />
+    <style name="RoundedPhoto12" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>
